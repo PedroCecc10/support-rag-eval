@@ -1,0 +1,17 @@
+[
+  {"id": "q01", "text": "I bought the course yesterday but nothing has arrived in my inbox", "relevant": ["case-welcome-email-typo", "policy-login"]},
+  {"id": "q02", "text": "The reset password link says it has expired as soon as I click it", "relevant": ["case-reset-link-expired", "policy-login"]},
+  {"id": "q03", "text": "Can I get my money back? I started two weeks ago", "relevant": ["policy-refunds", "case-late-refund-request"]},
+  {"id": "q04", "text": "My payment failed and now I cannot open the lessons", "relevant": ["policy-payment-plans", "case-card-declined-paused"]},
+  {"id": "q05", "text": "How do I get my certificate once I finish?", "relevant": ["policy-certificates"]},
+  {"id": "q06", "text": "My last name is spelled wrong on the certificate", "relevant": ["case-certificate-wrong-name", "policy-certificates"]},
+  {"id": "q07", "text": "Where can I watch the class I missed last night?", "relevant": ["policy-live-sessions", "case-recording-late"]},
+  {"id": "q08", "text": "I need an invoice with my company's VAT number for reimbursement", "relevant": ["policy-invoices", "case-invoice-tax-number"]},
+  {"id": "q09", "text": "Can I join the next group instead? I am too busy this month", "relevant": ["policy-cohort-transfer", "case-late-refund-request"]},
+  {"id": "q10", "text": "How long will I be able to see the material after the course ends?", "relevant": ["policy-access-duration"]},
+  {"id": "q11", "text": "Please erase everything you store about me", "relevant": ["policy-privacy"]},
+  {"id": "q12", "text": "Do the videos have subtitles? I am hard of hearing", "relevant": ["policy-accessibility"]},
+  {"id": "q13", "text": "I switched to a new email and all my courses disappeared", "relevant": ["case-email-change-lost-courses", "policy-login"]},
+  {"id": "q14", "text": "Is it possible to pay monthly instead of all at once?", "relevant": ["policy-payment-plans"]},
+  {"id": "q15", "text": "My quiz results disappear when I use my phone", "relevant": ["case-quiz-not-saving-mobile"]}
+]

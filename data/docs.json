@@ -1,0 +1,132 @@
+[
+  {
+    "id": "policy-refunds",
+    "kind": "policy",
+    "title": "Refund window",
+    "text": "A student can ask for a full refund within 14 days of enrolling, as long as they have finished less than a third of the lessons. After 14 days we do not refund the course. Instead we offer a free move to a later cohort. Refund requests go through the support form and are answered within two working days."
+  },
+  {
+    "id": "policy-payment-plans",
+    "kind": "policy",
+    "title": "Payment plans and missed payments",
+    "text": "Courses can be paid in one go or split into 3 or 6 monthly instalments. If an instalment fails, the student gets an email and has a 7-day grace period. After that, course access is paused until the card is updated. Access comes back by itself as soon as the payment goes through."
+  },
+  {
+    "id": "policy-login",
+    "kind": "policy",
+    "title": "Signing in and account access",
+    "text": "Students sign in with the email address they used at checkout. The welcome email with the sign-in link can land in spam or promotions folders. A password reset link is valid for 15 minutes and works only once. Some company email scanners open links automatically, which uses up the link before the student clicks it."
+  },
+  {
+    "id": "policy-certificates",
+    "kind": "policy",
+    "title": "Certificates of completion",
+    "text": "A certificate is issued when every lesson is marked complete and the final quiz is passed with at least 70 percent. It appears on the student's profile page within 24 hours. The name printed on the certificate comes from the profile and support can correct it once."
+  },
+  {
+    "id": "policy-cohort-transfer",
+    "kind": "policy",
+    "title": "Moving to a later cohort",
+    "text": "A student can switch to a later cohort of the same course once, free of charge. The request must reach support at least 7 days before the original cohort starts, or at any time for medical or family reasons. Progress already made carries over."
+  },
+  {
+    "id": "policy-live-sessions",
+    "kind": "policy",
+    "title": "Live classes and recordings",
+    "text": "Live classes are held on video calls and shown in the course calendar in the student's own time zone. Every live class is recorded. The recording is posted on the course page within 48 hours, together with the slides."
+  },
+  {
+    "id": "policy-invoices",
+    "kind": "policy",
+    "title": "Invoices and company details",
+    "text": "Every payment creates an invoice that can be downloaded from the billing page of the account. If a student needs a company name, address or tax number on the invoice, support can reissue it within 30 days of the payment."
+  },
+  {
+    "id": "policy-access-duration",
+    "kind": "policy",
+    "title": "How long course access lasts",
+    "text": "Course material stays available for 12 months from the cohort start date. Downloads such as worksheets can be kept forever. Students can ask for an extension of up to 3 months for medical reasons."
+  },
+  {
+    "id": "policy-privacy",
+    "kind": "policy",
+    "title": "Personal data requests",
+    "text": "Students can ask for a copy of their personal data or for their account to be deleted. Requests are confirmed by email and completed within 30 days. Deleting the account also removes certificates and course progress, and cannot be undone."
+  },
+  {
+    "id": "policy-accessibility",
+    "kind": "policy",
+    "title": "Accessibility support",
+    "text": "All course videos have captions and a written transcript. Students who need extra time on quizzes, or material in another format, can ask support and we set it up before the course starts."
+  },
+  {
+    "id": "case-welcome-email-typo",
+    "kind": "case",
+    "solved": true,
+    "title": "Paid for a course but received no welcome email",
+    "text": "Situation: a student paid and heard nothing for two days. Resolution: the checkout email had a typo in the domain. Support corrected the email on the account and sent the sign-in link again. The student signed in the same day."
+  },
+  {
+    "id": "case-reset-link-expired",
+    "kind": "case",
+    "solved": true,
+    "title": "Password reset link expired on first click",
+    "text": "Situation: every reset link showed as expired the moment the student opened it. Resolution: the student's work email scanner was opening the link first. Support sent a one-time code by hand and suggested using a personal email address for the account."
+  },
+  {
+    "id": "case-certificate-wrong-name",
+    "kind": "case",
+    "solved": true,
+    "title": "Certificate shows a misspelled surname",
+    "text": "Situation: the certificate had the surname spelled wrong because of an autocorrect at sign-up. Resolution: support fixed the profile name and generated the certificate again. The student was told this correction can only be done once."
+  },
+  {
+    "id": "case-recording-late",
+    "kind": "case",
+    "solved": true,
+    "title": "Recording of last night's live class not posted",
+    "text": "Situation: a student missed a live class and could not find the replay the next morning. Resolution: the video was still processing. It was posted on the course page that afternoon, inside the usual 48 hours."
+  },
+  {
+    "id": "case-card-declined-paused",
+    "kind": "case",
+    "solved": true,
+    "title": "Card declined on an instalment, lessons locked",
+    "text": "Situation: the second monthly instalment failed because the card had expired, and after the grace period the lessons were locked. Resolution: the student added a new card on the billing page, the payment went through and access came back within minutes."
+  },
+  {
+    "id": "case-late-refund-request",
+    "kind": "case",
+    "solved": true,
+    "title": "Asked for money back three weeks after starting",
+    "text": "Situation: a student wanted a refund 21 days after enrolling because work got busy. Resolution: the request was outside the 14-day window. Support offered a free move to the next cohort, which the student accepted."
+  },
+  {
+    "id": "case-quiz-not-saving-mobile",
+    "kind": "case",
+    "solved": false,
+    "title": "Quiz answers lost on the phone app",
+    "text": "Situation: a student said quiz scores vanished after submitting on the mobile app, while the desktop site worked. Resolution: none recorded. The thread was closed without a reply."
+  },
+  {
+    "id": "case-invoice-tax-number",
+    "kind": "case",
+    "solved": true,
+    "title": "Invoice needed the employer's tax number",
+    "text": "Situation: a student's employer was paying them back and needed its company name and tax number on the invoice. Resolution: support reissued the invoice with the company details two weeks after the payment."
+  },
+  {
+    "id": "case-email-change-lost-courses",
+    "kind": "case",
+    "solved": true,
+    "title": "Courses gone after changing email address",
+    "text": "Situation: a student signed in with a new email address and saw an empty dashboard. Resolution: the new address had created a second account. Support merged the two accounts so the courses and progress showed under the new email."
+  },
+  {
+    "id": "case-video-buffering",
+    "kind": "case",
+    "solved": false,
+    "title": "Videos keep buffering",
+    "text": "Situation: a student reported that lesson videos stop and buffer every few seconds on a slow connection. Resolution: unclear. Support asked for a speed test and the student did not reply."
+  }
+]
